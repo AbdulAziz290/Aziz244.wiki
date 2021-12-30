@@ -1,4 +1,5 @@
-|sl.no |Name|Address|Hobbies| others|
+|Sl.No |Name|Address|Hobbies| others|
 |------|-----|-------|---------|----------|
-01|Yaseer Badami| keshwapur Hubli|Playing Football| 
-02|Aishwarya Gadad| Keshwapur|singing
+01|Yaseer Badami| Keshwapur Hubli|Playing Football| 
+02|Aishwarya Gadad| Keshwapur|Singing|
+03|Somanath RK|Hubli|Playing Musical Instruments|
